@@ -3,19 +3,34 @@ Přehled všech využívaných komponent napříč celým webem.
 
 [http://localhost:3003/](http://localhost:3003/)
 
-# Jak nainstalovat a spustit?
+## Jak nainstalovat a spustit?
 
-## Develope
+### Install
+Add @nuxtjs/storybook dependency to your project
+
+`yarn add --dev @nuxtjs/storybook`
+
+### .gitignore setup
+Next, add this lines to your .gitignore
+
+`.nuxt-storybook`
+`storybook-static`
+
+### nuxt.config.js
+
+`storybook: {}`
+
+### Develope
 To start Storybook in development environment
 
 `yarn nuxt storybook`
 
-## Export
+### Export
 Export your Storybook into a static web application to deploy it to GitHub pages or any static hosting service
 
 `yarn nuxt storybook build`
 
-## Eject
+### Eject
 Generate manual config directory for Storybook
 
 `yarn nuxt storybook eject`
